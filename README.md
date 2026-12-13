@@ -1,10 +1,10 @@
 # Marketing by Madyson
 
-# Project Overview
+## Project Overview
 
-##### Marketing by Madyson is a personal marketing portfolio created to showcase my work, experience, interests, and approach to marketing. The goal was to build a website that feels professional and polished while still reflecting my personality and creative style.
+####### Marketing by Madyson is a personal marketing portfolio created to showcase my work, experience, interests, and approach to marketing. The goal was to build a website that feels professional and polished while still reflecting my personality and creative style.
 
-##### As a Marketing major with a Data Analytics certificate at the University of Montana, I wanted the website to communicate both sides of my interests: creative storytelling and understanding consumer behavior. The portfolio highlights my experience with social media, content creation, marketing campaigns, and audience engagement.
+####### As a Marketing major with a Data Analytics certificate at the University of Montana, I wanted the website to communicate both sides of my interests: creative storytelling and understanding consumer behavior. The portfolio highlights my experience with social media, content creation, marketing campaigns, and audience engagement.
 
 #### The website includes four main pages:
 
