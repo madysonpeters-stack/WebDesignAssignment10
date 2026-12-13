@@ -1,67 +1,389 @@
+
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Selected social media, content creation, research, and marketing projects.">
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Selected social media, content creation, research, and marketing projects by Madyson Peters.">
 <title>Portfolio | Marketing by Madyson</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css"><script src="script.js" defer></script></head>
-<body><a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><div class="nav-wrap">
-<a class="wordmark" href="index.html" aria-label="Marketing by Madyson home"><span class="wordmark-main">marketing</span><span class="wordmark-sub">by madyson<span class="pink-dot">.</span></span></a>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
-<nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a class="nav-link  " href="index.html">Home</a><a class="nav-link active " href="portfolio.html" aria-current="page">Portfolio</a><a class="nav-link  " href="about.html">About Me</a><a class="nav-link  nav-contact" href="contact.html">Contact <span aria-hidden="true">↗</span></a></nav></div></header>
-<main id="main"><section class="page-hero"><div class="section-shell"><p class="eyebrow">A COLLECTION OF IDEAS</p><h1>Work with a little <em>purpose.</em></h1><p>A look at the projects, campaigns, and creative experiments that have shaped the way I think about marketing.</p></div></section>
-<section class="page-content section-shell"><div class="filter-row" role="group" aria-label="Filter portfolio projects">
-<button class="filter-button" type="button" data-filter="all" aria-pressed="true">All projects</button><button class="filter-button" type="button" data-filter="social" aria-pressed="false">Social media</button><button class="filter-button" type="button" data-filter="content" aria-pressed="false">Content creation</button><button class="filter-button" type="button" data-filter="research" aria-pressed="false">Research &amp; strategy</button></div>
-<div class="portfolio-grid">
-<article class="portfolio-card portfolio-card-featured" id="college-of-business" data-category="social">
-  <div class="project-art art-blue">
-    <span class="art-kicker">SOCIAL MEDIA · CAMPAIGN</span>
-    <span class="art-display">Stories<br>that connect ✳</span>
-    <span class="art-bottom">UM COLLEGE OF BUSINESS</span>
+
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+
+<style>
+/* PROJECT EMBEDS */
+
+.project-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 22px 0;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #eaf0f8;
+}
+
+.project-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.project-embed-square {
+  aspect-ratio: 1 / 1;
+}
+
+.project-embed-caption {
+  color: #68778b;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 10px 0 20px;
+}
+
+.project-card-content {
+  padding: 0 24px 25px;
+}
+
+.project-card-content h2 {
+  margin-top: 0;
+}
+
+.project-card-content > p {
+  line-height: 1.8;
+}
+
+.project-card-content .tag-list {
+  margin-top: 15px;
+}
+
+.instagram-showcase {
+  padding: 25px;
+}
+
+@media (max-width: 650px) {
+  .project-embed {
+    margin: 18px 0;
+  }
+
+  .project-card-content {
+    padding: 0 16px 22px;
+  }
+
+  .instagram-showcase {
+    padding: 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="nav-wrap">
+
+    <a class="wordmark" href="index.html" aria-label="Marketing by Madyson home">
+      <span class="wordmark-main">marketing</span>
+      <span class="wordmark-sub">by madyson<span class="pink-dot">.</span></span>
+    </a>
+
+    <button class="menu-toggle" type="button"
+      aria-expanded="false" aria-controls="primary-nav"
+      aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link active" href="portfolio.html" aria-current="page">Portfolio</a>
+      <a class="nav-link" href="about.html">About Me</a>
+      <a class="nav-link nav-contact" href="contact.html">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+
   </div>
-  <div class="project-copy">
-    <h2>UM College of Business</h2>
-    <p>Social media coordination, campaign execution, and audience engagement across Instagram, Facebook, and LinkedIn. Instagram interactions tripled, while non-follower interactions increased from 20.2% to 52.8% during the period tracked.</p>
-    <div class="tag-list">
-      <span class="tag">Social strategy</span>
-      <span class="tag">Content planning</span>
-      <span class="tag">Audience engagement</span>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="section-shell">
+      <p class="eyebrow">A COLLECTION OF IDEAS</p>
+      <h1>Work with a little <em>purpose.</em></h1>
+      <p>
+        A look at the projects, campaigns, and creative experiments
+        that have shaped the way I think about marketing.
+      </p>
     </div>
+  </section>
+
+  <section class="page-content section-shell">
+
+    <div class="filter-row" role="group" aria-label="Filter portfolio projects">
+      <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All projects</button>
+      <button class="filter-button" type="button" data-filter="social" aria-pressed="false">Social media</button>
+      <button class="filter-button" type="button" data-filter="content" aria-pressed="false">Content creation</button>
+      <button class="filter-button" type="button" data-filter="research" aria-pressed="false">Research &amp; strategy</button>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <!-- UM COLLEGE OF BUSINESS -->
+      <article class="portfolio-card portfolio-card-featured"
+        id="college-of-business" data-category="social">
+
+        <div class="project-art art-blue">
+          <span class="art-kicker">SOCIAL MEDIA · CAMPAIGN</span>
+          <span class="art-display">Stories<br>that connect ✳</span>
+          <span class="art-bottom">UM COLLEGE OF BUSINESS</span>
+        </div>
+
+        <div class="project-card-content">
+          <h2>UM College of Business</h2>
+          <p>
+            Social media coordination, campaign execution, and audience
+            engagement across Instagram, Facebook, and LinkedIn. Instagram
+            interactions tripled, while non-follower interactions increased
+            from 20.2% to 52.8% during the period tracked.
+          </p>
+
+          <div class="tag-list">
+            <span class="tag">Social strategy</span>
+            <span class="tag">Content planning</span>
+            <span class="tag">Audience engagement</span>
+          </div>
+        </div>
+
+        <div class="instagram-showcase">
+          <div class="instagram-heading">
+            <span class="eyebrow">SELECTED SOCIAL CONTENT</span>
+            <h3>Made to connect.</h3>
+            <p>A few examples of content created for the UM College of Business Instagram.</p>
+          </div>
+
+          <div class="instagram-grid">
+
+            <div class="instagram-embed">
+              <blockquote class="instagram-media"
+                data-instgrm-permalink="https://www.instagram.com/p/Ddpb189EU7F/"
+                data-instgrm-version="14"></blockquote>
+            </div>
+
+            <div class="instagram-embed">
+              <blockquote class="instagram-media"
+                data-instgrm-permalink="https://www.instagram.com/p/DYh7hWyGAoi/"
+                data-instgrm-version="14"></blockquote>
+            </div>
+
+            <div class="instagram-embed">
+              <blockquote class="instagram-media"
+                data-instgrm-permalink="https://www.instagram.com/reel/DeKPojgRQOn/"
+                data-instgrm-version="14"></blockquote>
+            </div>
+
+          </div>
+        </div>
+      </article>
+
+
+      <!-- WHAT'S IN YOUR CUP -->
+      <article class="portfolio-card" id="content-creation" data-category="content">
+
+        <div class="project-art art-pink">
+          <span class="art-kicker">CONTENT · VIDEO</span>
+          <span class="art-display art-display-serif">What's in<br>your cup?</span>
+          <span class="art-bottom">A CONTENT SERIES</span>
+        </div>
+
+        <div class="project-card-content">
+          <h2>What's in Your Cup?</h2>
+          <p>
+            A coffee-focused YouTube series supported by short-form
+            social promotion. This project brought together video
+            storytelling, creative development, and platform-specific content.
+          </p>
+
+          <div class="tag-list">
+            <span class="tag">Video content</span>
+            <span class="tag">TikTok</span>
+            <span class="tag">Creative development</span>
+          </div>
+
+          <div class="project-embed">
+            <iframe
+              src="https://www.youtube.com/embed/2HLw_zn1b-I"
+              title="What's in Your Cup? YouTube video"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <p class="project-embed-caption">
+            Watch the What's in Your Cup? video series.
+          </p>
+        </div>
+      </article>
+
+
+      <!-- RODEO CANVA PROJECT -->
+      <article class="portfolio-card" id="rodeo-project" data-category="content">
+
+        <div class="project-art art-blue">
+          <span class="art-kicker">CREATIVE PROJECT · DESIGN</span>
+          <span class="art-display art-display-serif">Creative<br>in action.</span>
+          <span class="art-bottom">RODEO PROJECT</span>
+        </div>
+
+        <div class="project-card-content">
+          <h2>Rodeo Creative Project</h2>
+          <p>
+            A visual project exploring creative communication and
+            presentation. This example showcases my approach to
+            organizing information and developing visual content.
+          </p>
+
+          <div class="tag-list">
+            <span class="tag">Visual communication</span>
+            <span class="tag">Creative design</span>
+            <span class="tag">Content development</span>
+          </div>
+
+          <div class="project-embed project-embed-square">
+            <iframe
+              src="https://www.canva.com/design/DAHJqFawYBI/nmhtfHwBmnIgaP5YHgJbdQ/view?embed"
+              title="Rodeo creative project presentation"
+              loading="lazy"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <p class="project-embed-caption">
+            Explore the Rodeo project presentation.
+          </p>
+        </div>
+      </article>
+
+
+      <!-- MARKETING RESEARCH CANVA PROJECT -->
+      <article class="portfolio-card" id="marketing-research" data-category="research">
+
+        <div class="project-art art-sky">
+          <span class="art-kicker">MARKETING · RESEARCH</span>
+          <span class="art-display art-display-serif">Curiosity<br>into ideas.</span>
+          <span class="art-bottom">RESEARCH &amp; CLASS PROJECTS</span>
+        </div>
+
+        <div class="project-card-content">
+          <h2>Marketing Research &amp; Consumer Behavior</h2>
+          <p>
+            Research exploring the relationship between happiness,
+            online gambling engagement, and smartphone addiction.
+            This project gave me an opportunity to examine consumer
+            behavior and the factors that can influence decisions.
+          </p>
+
+          <div class="tag-list">
+            <span class="tag">Consumer behavior</span>
+            <span class="tag">Research</span>
+            <span class="tag">Analysis</span>
+          </div>
+
+          <div class="project-embed">
+            <iframe
+              src="https://www.canva.com/design/DAHGx6VhMIs/6GHcTQ1O6E-jLqzlALha6w/view?embed"
+              title="Research project: Online gambling and smartphone addiction"
+              loading="lazy"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <p class="project-embed-caption">
+            View the research project and presentation.
+          </p>
+        </div>
+      </article>
+
+
+      <!-- EVENT AND COMMUNITY MARKETING -->
+      <article class="portfolio-card" id="event-marketing" data-category="social">
+
+        <div class="project-art art-blue">
+          <span class="art-kicker">EVENTS · PROMOTION</span>
+          <span class="art-display art-display-serif">Making<br>moments matter.</span>
+          <span class="art-bottom">EVENT MARKETING</span>
+        </div>
+
+        <div class="project-card-content">
+          <h2>Event &amp; Community Marketing</h2>
+          <p>
+            Planning and promotional work connected to events,
+            local audiences, and community engagement. I enjoy
+            finding creative ways to bring people together and
+            make information more accessible.
+          </p>
+
+          <div class="tag-list">
+            <span class="tag">Event promotion</span>
+            <span class="tag">Communications</span>
+            <span class="tag">Engagement</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="detail-panel">
+      <p class="eyebrow">A NOTE ON THE WORK</p>
+      <h2>More than the finished post.</h2>
+      <p>
+        These projects reflect my interest in combining creative
+        communication with an understanding of audiences. From
+        social content to research and visual storytelling, each
+        project has helped me develop a more thoughtful approach
+        to marketing.
+      </p>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+
+  <div class="section-shell footer-top">
+
+    <a class="wordmark wordmark-footer" href="index.html">
+      <span class="wordmark-main">marketing</span>
+      <span class="wordmark-sub">by madyson<span class="pink-dot">.</span></span>
+    </a>
+
+    <p>Creative ideas. Thoughtful marketing. Real connections.</p>
+
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About Me</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
   </div>
 
-  <div class="instagram-showcase">
-    <div class="instagram-heading">
-      <span class="eyebrow">SELECTED SOCIAL CONTENT</span>
-      <h3>Made to connect.</h3>
-      <p>A few examples of the content created for the UM College of Business Instagram.</p>
-    </div>
-    <div class="instagram-grid">
-      <div class="instagram-embed">
-        <blockquote class="instagram-media"
-          data-instgrm-permalink="https://www.instagram.com/p/Ddpb189EU7F/"
-          data-instgrm-version="14"></blockquote>
-      </div>
-      <div class="instagram-embed">
-        <blockquote class="instagram-media"
-          data-instgrm-permalink="https://www.instagram.com/p/DYh7hWyGAoi/"
-          data-instgrm-version="14"></blockquote>
-      </div>
-      <div class="instagram-embed">
-        <blockquote class="instagram-media"
-          data-instgrm-permalink="https://www.instagram.com/reel/DeKPojgRQOn/"
-          data-instgrm-version="14"></blockquote>
-      </div>
-    </div>
+  <div class="section-shell footer-bottom">
+    <span>© <span id="year"></span> Marketing by Madyson</span>
+    <span>Made with curiosity <span class="pink-dot">✳</span></span>
   </div>
-</article>
-<article class="portfolio-card" id="content-creation" data-category="content"><div class="project-art art-pink"><span class="art-kicker">CONTENT · VIDEO</span><span class="art-display art-display-serif">What's in<br>your cup?</span><span class="art-bottom">A CONTENT SERIES</span></div><h2>What's in Your Cup?</h2><p>A coffee-focused YouTube series supported by short-form social promotion. </p><div class="tag-list"><span class="tag">Video content</span><span class="tag">TikTok</span><span class="tag">Creative development</span></div></article>
-<article class="portfolio-card" id="creative-projects" data-category="research"><div class="project-art art-sky"><span class="art-kicker">MARKETING · RESEARCH</span><span class="art-display art-display-serif">Curiosity<br>into ideas.</span><span class="art-bottom">RESEARCH &amp; CLASS PROJECTS</span></div><h2>Marketing Research &amp; Consumer Behavior</h2><p>Consumer behavoir research done on the link between happiness and online gambling addiction. Marketing research done for Montana non-profit skate park.</p><div class="tag-list"><span class="tag">Consumer behavior</span><span class="tag">Research</span><span class="tag">Analysis</span></div></article>
-<article class="portfolio-card" data-category="content"><div class="project-art art-blue"><span class="art-kicker">EVENTS · PROMOTION</span><span class="art-display art-display-serif">Making<br>moments matter.</span><span class="art-bottom">EVENT MARKETING</span></div><h2>Event &amp; Community Marketing</h2><p>Planning and promotional work connected to events, local audiences, and community engagement. </p><div class="tag-list"><span class="tag">Event promotion</span><span class="tag">Communications</span><span class="tag">Engagement</span></div></article>
-</div>
-<div class="detail-panel"><p class="eyebrow">A NOTE ON THE WORK</p><h2>More than the finished post.</h2><p>The posts above were designed, developed, and marketed soley by me. The ideas came from analyzing social media trends and current media on UM's COB Instagram.</p></div></section></main>
-<footer class="site-footer"><div class="section-shell footer-top">
-<a class="wordmark wordmark-footer" href="index.html"><span class="wordmark-main">marketing</span><span class="wordmark-sub">by madyson<span class="pink-dot">.</span></span></a>
-<p>Creative ideas. Thoughtful marketing. Real connections.</p><nav class="footer-nav" aria-label="Footer navigation"><a href="index.html">Home</a><a href="portfolio.html">Portfolio</a><a href="about.html">About Me</a><a href="contact.html">Contact</a></nav></div>
-<div class="section-shell footer-bottom"><span>© <span id="year"></span> Marketing by Madyson</span><span>Made with curiosity <span class="pink-dot">✳</span></span></div></footer><script async src="https://www.instagram.com/embed.js"></script></body></html>
+
+</footer>
+
+<script async src="https://www.instagram.com/embed.js"></script>
+
+</body>
+</html>
