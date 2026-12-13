@@ -81,12 +81,12 @@
 .hero-photo-placeholder {
     position: absolute;
     top: 50%;
-    left: 50%;
-    right: auto;
+    right: 0;
+    left: auto;
     bottom: auto;
-    transform: translate(-50%, -50%);
-    width: min(75%, 650px);
-    height: 460px;
+    transform: translateY(-50%);
+    width: min(48%, 560px);
+    height: 420px;
     overflow: hidden;
     border-radius: 46% 46% 8px 8px;
 }
