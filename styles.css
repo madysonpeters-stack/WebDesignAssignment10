@@ -90,3 +90,22 @@
   position: absolute;
   inset: 0;
 }
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-copy {
+  animation: fadeUp 0.8s ease-out both;
+}
+
+.hero-visual {
+  animation: fadeUp 1s ease-out both;
+}
